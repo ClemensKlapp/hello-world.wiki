@@ -1,0 +1,3 @@
+Welcome to the hello-world wiki!
+Oh ja, da kann man was schreiben... 
+Man kann es auch *fett* formatieren
